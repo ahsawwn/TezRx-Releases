@@ -1,4 +1,4 @@
-# PharmaPOS help
+# TezRx help
 
 | Guide | For |
 |-------|-----|
@@ -10,5 +10,5 @@
 | [Updates](update-guide.md) | How updates work, failures, going back |
 | [First week](first-week-checklist.md) | What to check after installing |
 
-Still stuck? In PharmaPOS, open **Settings → About → Export diagnostics** and
+Still stuck? In TezRx, open **Settings → About → Export diagnostics** and
 send the file to your supplier. It holds no customer or sale data.

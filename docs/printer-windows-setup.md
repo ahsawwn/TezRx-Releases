@@ -3,7 +3,7 @@
 *Settings → Hardware & FBR → Printer.* Four ways to connect a receipt
 printer. **Path 1 is the right one for almost every pharmacy.**
 
-| Path | Mode in PharmaPOS | QR code | Cash drawer | Printer still works in other apps | Driver |
+| Path | Mode in TezRx | QR code | Cash drawer | Printer still works in other apps | Driver |
 |---|---|---|---|---|---|
 | **1. Windows driver (recommended)** | OS Printer (raw ESC/POS) | Yes | Yes | **Yes** | Vendor driver |
 | 2. Network (Ethernet) | Direct ESC/POS → Network | Yes | Yes | Yes | None |
@@ -29,7 +29,7 @@ and the cash drawer, and the printer stays a normal Windows printer.
    Bluetooth & devices → Printers & scanners*, e.g. `XP-80C`.
 2. In Windows, open the printer → *Print a test page*, to confirm the driver
    works.
-3. In PharmaPOS: **Settings → Hardware → Printer**
+3. In TezRx: **Settings → Hardware → Printer**
    - Mode: **OS Printer (raw ESC/POS)**
    - Printer: pick `XP-80C` from the list (↻ refreshes it). Leave it on
      *System default printer* only if the thermal printer is the Windows
@@ -58,7 +58,7 @@ Works the same on Windows and Linux and needs no driver at all.
 2. Give the printer a **fixed IP**: reserve it in the router (DHCP
    reservation), or set a static IP with the vendor's network tool. A
    changing IP breaks printing after the next power cut.
-3. PharmaPOS: Mode **Direct ESC/POS** → Connection **Network (TCP)** →
+3. TezRx: Mode **Direct ESC/POS** → Connection **Network (TCP)** →
    Address `192.168.1.87:9100` (port 9100 is the standard "raw" port; if no
    port is given, 9100 is used).
 4. Save → **Print test receipt** → **Open drawer**.
@@ -67,7 +67,7 @@ Several tills can share one network printer.
 
 ## Path 3: USB direct (WinUSB): only for a dedicated printer
 
-Choose this only if the printer is used by PharmaPOS and nothing else, and
+Choose this only if the printer is used by TezRx and nothing else, and
 Path 1 is not possible (for example, no vendor driver exists).
 
 **What it costs:** WinUSB *replaces* the vendor driver. The printer vanishes
@@ -78,7 +78,7 @@ driver is reinstalled.
 1. Download **Zadig** (zadig.akeo.ie). *Options → List All Devices* →
    pick the printer (e.g. `USB Printing Support` or `POS58`) → target driver
    **WinUSB** → *Replace Driver*.
-2. PharmaPOS: Mode **Direct ESC/POS** → Connection **USB**. A warning
+2. TezRx: Mode **Direct ESC/POS** → Connection **USB**. A warning
    explains the WinUSB trade-off and offers *Switch to raw mode*. Choose
    *Continue with USB anyway*.
 3. Address: pick the detected `vid:pid` (e.g. `0416:5011`) → Save → Print
@@ -93,7 +93,7 @@ After that, Path 1 works again.
 Some printers (and USB-to-serial cables) appear under *Device Manager →
 Ports (COM & LPT)* as `USB-SERIAL CH340 (COM3)` rather than as a printer.
 
-1. PharmaPOS: Mode **Direct ESC/POS** → Connection **Serial / COM**.
+1. TezRx: Mode **Direct ESC/POS** → Connection **Serial / COM**.
 2. Click **Detect COM ports** and pick the port (e.g. `COM3`), or type it.
 3. Baud rate: as printed on the self-test page; **9600** for most, 115200
    for some newer models.

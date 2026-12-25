@@ -9,7 +9,7 @@ send the zip (no customer or sale data in it).
 |---------|-----|
 | Nothing happens on Windows 10 | WebView2 runtime missing and the PC was offline during install. Connect to the internet and reinstall, or install the *Microsoft Edge WebView2 Runtime*. |
 | Blank white window | Graphics driver issue. Update the GPU driver; on Linux try `WEBKIT_DISABLE_DMABUF_RENDERER=1 ./PharmaPOS.AppImage`. |
-| "PharmaPOS couldn't start" with an error | Send diagnostics. Data is safe in the data folder. |
+| "TezRx couldn't start" with an error | Send diagnostics. Data is safe in the data folder. |
 | Starts on the licence screen | See *Licence* below. |
 | Crashes after restoring a backup | The previous database is kept as `pharmapos.db.pre-restore-<time>` in the data folder; rename it back to `pharmapos.db` to undo. |
 

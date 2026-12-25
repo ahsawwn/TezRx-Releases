@@ -43,7 +43,7 @@ for cash sales; F10 on the POS opens it any time. If it does not open, try
 | Symptom | Fix |
 |---------|-----|
 | Nothing prints, no error | Wrong COM port/baud, or the printer is in a different mode. Print the self-test page; check the baud rate there. |
-| "Access denied" / port busy | Another program (the vendor's tool, a second PharmaPOS) has the port. Close it. |
+| "Access denied" / port busy | Another program (the vendor's tool, a second TezRx) has the port. Close it. |
 | Garbage characters | Baud rate mismatch (serial) or OS mode on a printer without a driver. |
 | Text cut off at the right | Wrong paper width: set 58 or 80 to match the roll. |
 | Paper doesn't feed / blank receipts | Thermal paper inserted upside down (the coated side faces the print head), or the roll is not thermal paper. |

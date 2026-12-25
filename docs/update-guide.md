@@ -2,17 +2,17 @@
 
 ## How it works
 
-- PharmaPOS checks GitHub Releases about 20 seconds after start-up and then
+- TezRx checks GitHub Releases about 20 seconds after start-up and then
   every 24 hours (Settings → Advanced → Updates to turn automatic checks
   off).
 - When a new version exists, owners and managers get a message with
   **Download** or **Later**. *Later* keeps a banner on the dashboard for a week.
 - *Download* fetches the update and **verifies its signature** (only packages
-  signed with PharmaPOS's key install). You can hide the progress window and
+  signed with TezRx's key install). You can hide the progress window and
   keep selling.
-- When it is ready, choose **Install and restart**. PharmaPOS closes, installs
+- When it is ready, choose **Install and restart**. TezRx closes, installs
   the update and opens again. Finish the current sale first. If you close
-  PharmaPOS before installing, download the update again.
+  TezRx before installing, download the update again.
 - On Windows with the standard installer (`…-setup.exe`) the update is
   **silent**: no administrator permission (UAC) prompt and no clicks, just a
   progress bar while the new version replaces the old one in
@@ -49,6 +49,6 @@ There is no automatic downgrade.
 2. Uninstall, then install the previous version's installer (`…-setup.exe`/MSI/AppImage) from the
    GitHub release page.
 3. If the older version refuses the database ("backup is from a newer
-   PharmaPOS"), restore the last backup taken **before** the update.
+   TezRx"), restore the last backup taken **before** the update.
 
 Report the problem with **Settings → About → Export diagnostics**.
