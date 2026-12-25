@@ -1,7 +1,6 @@
 # TezRx
 
-*Called PharmaPOS before version 0.3.0. Windows, the installer and this page's address
-still use that name. It is the same program, and your data and licence carry over.*
+*Formerly PharmaPOS. It is the same program, and your data and licence carry over.*
 
 Pharmacy point of sale and inventory for Windows 10 and 11.
 
@@ -10,8 +9,8 @@ TezRx fetches, and the help guides. It does not contain the source code.
 
 ## Install
 
-1. Open [Releases](https://github.com/ahsawwn/PharmaPOS-Releases/releases) and
-   download `PharmaPOS_<version>_x64-setup.exe` from the latest release.
+1. Open [Releases](https://github.com/ahsawwn/TezRx-Releases/releases) and
+   download `TezRx_<version>_x64-setup.exe` from the latest release.
 2. Run it. Windows may show "Windows protected your PC", because the installer
    has no Windows publisher certificate yet. Check that you downloaded it from
    this page, then choose **More info → Run anyway**.
