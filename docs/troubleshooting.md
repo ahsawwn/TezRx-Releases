@@ -8,7 +8,7 @@ send the zip (no customer or sale data in it).
 | Symptom | Fix |
 |---------|-----|
 | Nothing happens on Windows 10 | WebView2 runtime missing and the PC was offline during install. Connect to the internet and reinstall, or install the *Microsoft Edge WebView2 Runtime*. |
-| Blank white window | Graphics driver issue. Update the GPU driver; on Linux try `WEBKIT_DISABLE_DMABUF_RENDERER=1 ./PharmaPOS.AppImage`. |
+| Blank white window | Graphics driver issue. Update the GPU driver; on Linux try `WEBKIT_DISABLE_DMABUF_RENDERER=1 ./TezRx.AppImage`. |
 | "TezRx couldn't start" with an error | Send diagnostics. Data is safe in the data folder. |
 | Starts on the licence screen | See *Licence* below. |
 | Crashes after restoring a backup | The previous database is kept as `pharmapos.db.pre-restore-<time>` in the data folder; rename it back to `pharmapos.db` to undo. |
@@ -27,7 +27,7 @@ Manager → Ports* for a COM number; on Linux add the user to `lp`/`dialout`.
 | Symptom | Fix |
 |---------|-----|
 | Red "not synced for 24 hours" banner on a spoke | The hub is off, or its IP changed. Start the hub; check Settings → Sync shows the hub's current URL. |
-| "Connection refused" | Hub firewall blocks port 4747, or the hub has sync switched off. |
+| "Connection refused" | Hub firewall blocks port 4747 (after updating from 0.3.0 or older, allow TezRx again: *Windows Security → Firewall → Allow an app*), or the hub has sync switched off. |
 | "Unauthorized" | Shared secret differs: re-scan the hub's setup QR on the spoke. |
 | Hub PC dead | Settings → Sync → Failover → promote a spoke. |
 

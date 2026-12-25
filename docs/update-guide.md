@@ -16,7 +16,7 @@
 - On Windows with the standard installer (`…-setup.exe`) the update is
   **silent**: no administrator permission (UAC) prompt and no clicks, just a
   progress bar while the new version replaces the old one in
-  `%LOCALAPPDATA%\PharmaPOS`. Tills installed with the MSI for IT departments
+  `%LOCALAPPDATA%\TezRx`. Tills installed with the MSI for IT departments
   update from the MSI, and Windows asks for administrator permission on each
   update.
 - Your data is never touched by an update; the database is upgraded on the
@@ -24,6 +24,10 @@
 
 **Best practice:** update after closing the day, not in the middle of a rush.
 Take a backup first (Settings → Backup → Backup now).
+
+**Updating from 0.3.0 or older:** Windows shows TezRx instead of PharmaPOS from then on. If
+other tills or phones connect to this PC, Windows asks about the network again: allow
+**Private networks**. More in [Moving from PharmaPOS](install-windows.md#moving-from-pharmapos).
 
 ## Channels
 
