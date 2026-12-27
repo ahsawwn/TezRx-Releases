@@ -11,7 +11,8 @@ send the zip (no customer or sale data in it).
 | Blank white window | Graphics driver issue. Update the GPU driver; on Linux try `WEBKIT_DISABLE_DMABUF_RENDERER=1 ./TezRx.AppImage`. |
 | "TezRx couldn't start" with an error | Send diagnostics. Data is safe in the data folder. |
 | Starts on the licence screen | See *Licence* below. |
-| Crashes after restoring a backup | The previous database is kept as `pharmapos.db.pre-restore-<time>` in the data folder; rename it back to `pharmapos.db` to undo. |
+| Crashes after restoring a backup | The previous database is kept as `pharmapos.db.pre-restore-<time>` in the data folder. To undo, restore that file in Settings → Backup. |
+| "Enter your recovery code" at the start | Windows was installed again, or the disk was moved to another computer. Type the recovery code the owner wrote down. |
 
 Data folder: Windows `%APPDATA%\pk.pharmapos.app`, Linux
 `~/.local/share/pk.pharmapos.app`.
@@ -47,6 +48,7 @@ Manager → Ports* for a COM number; on Linux add the user to `lp`/`dialout`.
 | Symptom | Fix |
 |---------|-----|
 | "Last backup failed" on the dashboard | USB drive unplugged or full, or the network share is offline. Reconnect it; the next backup runs within a minute. |
+| "This backup is locked" when restoring | It was made on another computer. Enter that computer's recovery code in the restore window. |
 | "No backup configured" | Settings → Backup → set a folder (USB drive). |
 | Red "no successful backup for 24 hours" banner | Same as above; fix it today. |
 | Drive letter changed (E: → F:) | Update the folder in Settings → Backup, or assign the drive a fixed letter in *Disk Management*. |
