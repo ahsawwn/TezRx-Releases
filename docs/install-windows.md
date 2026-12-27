@@ -48,6 +48,31 @@ If an antivirus quarantines the installer or `TezRx.exe`, restore it and
 add an exclusion for `%LOCALAPPDATA%\TezRx` (MSI:
 `C:\Program Files\TezRx`).
 
+### Blocked by Smart App Control (Windows 11)
+
+Some Windows 11 PCs have an extra protection called Smart App Control. It blocks programs
+that Microsoft doesn't recognise and that have no paid code signing certificate. TezRx has
+none yet, so the message says that Smart App Control or an *Application Control policy*
+blocked the file, and there is no **Run anyway**. This doesn't mean a virus was found.
+
+To see whether it is on: *Settings → Privacy & security → Windows Security → App & browser
+control → Smart App Control*.
+
+Windows can't make an exception for one program, so the choices are:
+
+- **Use another PC** where it is off, or one with Windows 10. Nothing has to be changed there.
+- **Turn it off** on that page, then run the installer again. This is the owner's decision:
+  the PC loses this extra check for **every** program, not only TezRx. Microsoft Defender or
+  your antivirus keeps working. On a PC that belongs to a company, ask its IT person first.
+
+Before turning it off, make sure the installer came from
+<https://github.com/ahsawwn/TezRx-Releases/releases>.
+
+Leave it off for as long as the PC runs TezRx. If it is turned on again, Windows can stop
+TezRx from opening or updating. Your data stays on the PC. Microsoft says recent Windows 11
+updates let you turn it on again later without reinstalling Windows; on older ones that may
+not be possible.
+
 ### MSI (IT departments)
 
 Run the MSI as an administrator (or deploy it with
