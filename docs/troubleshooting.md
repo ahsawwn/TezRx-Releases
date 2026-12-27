@@ -11,11 +11,11 @@ send the zip (no customer or sale data in it).
 | Blank white window | Graphics driver issue. Update the GPU driver; on Linux try `WEBKIT_DISABLE_DMABUF_RENDERER=1 ./TezRx.AppImage`. |
 | "TezRx couldn't start" with an error | Send diagnostics. Data is safe in the data folder. |
 | Starts on the licence screen | See *Licence* below. |
-| Crashes after restoring a backup | The previous database is kept as `pharmapos.db.pre-restore-<time>` in the data folder. To undo, restore that file in Settings → Backup. |
+| Crashes after restoring a backup | The previous database is kept as `tezrx.db.pre-restore-<time>` in the data folder. To undo, restore that file in Settings → Backup. |
 | "Enter your recovery code" at the start | Windows was installed again, or the disk was moved to another computer. Type the recovery code the owner wrote down. |
 
-Data folder: Windows `%APPDATA%\pk.pharmapos.app`, Linux
-`~/.local/share/pk.pharmapos.app`.
+Data folder: Windows `%APPDATA%\pk.tezrx.app`, Linux
+`~/.local/share/pk.tezrx.app`. Up to 0.5.1 it was called `pk.pharmapos.app`.
 
 ## Printer not detected
 

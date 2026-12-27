@@ -42,7 +42,8 @@ TezRx installs to `%LOCALAPPDATA%\TezRx` (for example
 `C:\Users\Counter1\AppData\Local\TezRx`). Use the Windows account
 the till always signs in with: another Windows user on the same PC does not
 see that install. Its data (database, backups, logs, licence) lives in
-`%APPDATA%\pk.pharmapos.app` and survives uninstalls and updates.
+`%APPDATA%\pk.tezrx.app` and survives uninstalls and updates. Up to 0.5.1 the folder
+was called `pk.pharmapos.app`; updating renames it.
 
 If an antivirus quarantines the installer or `TezRx.exe`, restore it and
 add an exclusion for `%LOCALAPPDATA%\TezRx` (MSI:
@@ -140,5 +141,5 @@ you get back (Update licence). Each PC needs its own key.
 ## Uninstall
 
 *Settings → Apps → TezRx → Uninstall* (same for both installers). Data in
-`%APPDATA%\pk.pharmapos.app` is kept; delete that folder only if you really
+`%APPDATA%\pk.tezrx.app` is kept; delete that folder only if you really
 want to wipe the till (take a backup first).
